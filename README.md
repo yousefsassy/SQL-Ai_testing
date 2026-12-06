@@ -1,4 +1,13 @@
-# SQL-Ai_testing
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/banner-dark.svg">
+  <img src="docs/assets/banner-light.svg" width="100%" alt="SQL-Ai_testing">
+</picture>
+
+[![CI](https://github.com/yousefsassy/SQL-Ai_testing/actions/workflows/ci.yml/badge.svg)](https://github.com/yousefsassy/SQL-Ai_testing/actions/workflows/ci.yml)
+
+**[Setup](#setup) · [Run a final benchmark](#run-a-final-benchmark) · [Final test results](#final-test-results) · [Contributions](#contributions)**
+
+> **My role:** Team of four. My contribution: Qwen3 8B benchmarking and test item generation.
 
 A CS496 AI Engineering benchmark comparing four local Ollama models on ecommerce text-to-SQL. Each generated query and its reference query are executed against the same SQLite database.
 
